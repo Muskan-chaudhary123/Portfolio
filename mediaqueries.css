@@ -1,0 +1,249 @@
+
+
+/* TABLETS AND SMALL LAPTOPS */
+
+@media screen and (max-width: 1200px) {
+
+  #desktop-nav {
+    display: none;
+  }
+
+  #hamburger-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5%;
+    height: 10vh;
+  }
+
+  #profile {
+    display: block;
+    height: auto;
+    margin-bottom: 3rem;
+  }
+
+  .section__pic-container {
+    width: 275px;
+    height: 275px;
+    margin: 0 auto 2rem;
+  }
+
+  .about-containers {
+    flex-wrap: wrap;
+  }
+
+  .arrow {
+    display: none;
+  }
+
+  section {
+    height: auto;
+    margin: 0 5%;
+    padding-top: 8vh;
+  }
+
+  .experience-details-container {
+    margin-top: 1.5rem;
+  }
+
+  #contact,
+  #projects {
+    height: auto;
+  }
+}
+
+/* TABLETS */
+
+@media screen and (max-width: 900px) {
+
+  .title {
+    font-size: 2.5rem;
+  }
+
+  .nav-links {
+    font-size: 1.1rem;
+  }
+
+  .education-container {
+    gap: 1rem;
+  }
+
+  .education-card {
+    width: 100%;
+    max-width: 450px;
+  }
+
+  .experience-card {
+    max-width: 100%;
+  }
+
+  .article-container {
+    gap: 1.5rem;
+  }
+
+  .details-container {
+    flex-basis: 40%;
+  }
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 600px) {
+
+  #hamburger-nav {
+    height: 10vh;
+  }
+
+  .logo {
+    font-size: 1.35rem;
+  }
+
+  #profile {
+    margin-bottom: 1rem;
+    padding-top: 5vh;
+  }
+
+  .section__pic-container {
+    width: 220px;
+    height: 220px;
+    margin: 0 auto 1.5rem;
+  }
+
+  .section__text__p2 {
+    font-size: 1.1rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  section {
+    margin: 0 5%;
+    padding-top: 6vh;
+    padding-bottom: 2rem;
+  }
+
+  .about-containers {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .details-container {
+    width: auto;
+    flex: 1;
+  }
+
+  .education-card {
+    width: auto;
+  }
+
+  .edu-header {
+    align-items: flex-start;
+  }
+
+  .edu-title {
+    font-size: 1rem;
+  }
+
+  .edu-details {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .experience-sub-title {
+    font-size: 1.25rem;
+  }
+
+  .experience-card {
+    padding: 1.2rem;
+  }
+
+  .article-container {
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  article {
+    width: 8rem;
+    justify-content: flex-start;
+  }
+
+  article .icon {
+    height: 2rem;
+  }
+
+  .btn-container {
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    width: 9rem;
+    padding: 0.8rem;
+  }
+
+  .contact-info-upper-container {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .contact-info-container {
+    margin: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  .contact-info-container p {
+    font-size: 0.85rem;
+  }
+
+  footer {
+    height: auto;
+    padding: 2rem 0;
+  }
+
+  footer nav {
+    height: auto;
+    margin-bottom: 1.5rem;
+  }
+
+  footer .nav-links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  footer .nav-links li a {
+    font-size: 0.85rem;
+  }
+}
+
+/* VERY SMALL MOBILE */
+
+@media screen and (max-width: 380px) {
+
+  .section__pic-container {
+    width: 180px;
+    height: 180px;
+  }
+
+  .title {
+    font-size: 1.7rem;
+  }
+
+  .logo {
+    font-size: 1.15rem;
+  }
+
+  .btn {
+    width: 8rem;
+    font-size: 0.8rem;
+  }
+
+  .education-card {
+    padding: 1rem;
+  }
+
+  .edu-logo {
+    width: 55px;
+    height: 55px;
+  }
+}

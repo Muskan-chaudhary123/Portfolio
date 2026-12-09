@@ -1,0 +1,946 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Muskan Chaudhary, B.Tech Computer Science student, Software Developer and Indian Army Software Development Intern." />
+  <meta name="author" content="Muskan Chaudhary" />
+  <title>Muskan Chaudhary | Software Developer</title>
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav id="desktop-nav">
+  <div class="logo">Muskan Chaudhary</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<nav id="hamburger-nav">
+  <div class="logo">Muskan Chaudhary</div>
+  <div class="hamburger-menu">
+    <div class="hamburger-icon" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <div class="menu-links">
+      <li><a href="#about" onclick="toggleMenu()">About</a></li>
+      <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+      <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+      <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+      <li><a href="#certificates" onclick="toggleMenu()">Certificates</a></li>
+      <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+    </div>
+  </div>
+</nav>
+
+<!-- PROFILE -->
+<section id="profile">
+
+  <div class="section__pic-container">
+    <img
+      src="images/portfolioImage.jpg"
+      alt="Muskan Chaudhary"
+    />
+  </div>
+
+  <div class="section__text">
+    <p class="section__text__p1">Hello, I'm</p>
+
+    <h1 class="title">Muskan Chaudhary</h1>
+
+    <p class="section__text__p2">
+      Software Developer | Backend & Full Stack Development
+    </p>
+
+    <p class="section__text__p1">
+      B.Tech CSE | GTBIT | Class of 2027
+    </p>
+
+    <div class="btn-container">
+
+      <button
+        class="btn btn-color-2"
+        onclick="window.open('images/Muskan_Chaudhary20_Resume_ (1).pdf', '_blank')">
+        Download Resume
+      </button>
+
+      <button
+        class="btn btn-color-1"
+        onclick="location.href='#contact'">
+        Contact Me
+      </button>
+
+    </div>
+
+    <div id="socials-container">
+
+      <a href="https://www.linkedin.com/in/muskan-chaudhary-3a737a318/"
+         target="_blank" rel="noopener noreferrer">
+        <img
+          src="images/Color-of-the-LinkedIn-Logo.jpg"
+          alt="LinkedIn"
+          class="icon"
+        />
+      </a>
+
+      <a href="https://github.com/Muskan-chaudhary123"
+         target="_blank" rel="noopener noreferrer">
+        <img
+          src="images/Github-Logo-Transparent-Background-PNG.png"
+          alt="GitHub"
+          class="icon"
+        />
+      </a>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+
+  <p class="section__text__p1">Get To Know More</p>
+  <h1 class="title">About Me</h1>
+
+  <!-- EDUCATION -->
+  <div class="education-section">
+    <div class="education-container">
+
+      <div class="education-card">
+        <div class="edu-header">
+
+          <img
+            src="images/gtbit-logo.webp"
+            alt="GTBIT Logo"
+            class="edu-logo"
+          />
+
+          <div>
+            <h3 class="edu-title">
+              Guru Tegh Bahadur Institute of Technology
+            </h3>
+            <p class="edu-degree">
+              B.Tech in Computer Science & Engineering
+            </p>
+          </div>
+
+        </div>
+
+        <div class="edu-details">
+          <p class="edu-year">
+            <i class="fas fa-calendar-alt"></i>
+            June 2023 – June 2027
+          </p>
+
+          <p class="edu-cgpa">
+            CGPA: <strong>9.39/10</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="education-card">
+        <div class="edu-header">
+
+          <img
+            src="images/ggsss.png"
+            alt="School Logo"
+            class="edu-logo"
+          />
+
+          <div>
+            <h3 class="edu-title">
+              Government Girls Senior Secondary School
+            </h3>
+            <p class="edu-degree">
+              Senior Secondary Education (Science)
+            </p>
+          </div>
+
+        </div>
+
+        <div class="edu-details">
+          <p class="edu-year">
+            <i class="fas fa-calendar-alt"></i>
+            2020 – 2022
+          </p>
+
+          <p class="edu-cgpa">
+            Percentage: <strong>87%</strong>
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ABOUT DESCRIPTION -->
+  <div class="about-content">
+
+    <div class="about-description">
+      <p>
+        I am a Computer Science and Engineering undergraduate at
+        Guru Tegh Bahadur Institute of Technology with a strong
+        interest in software engineering, backend development
+        and problem-solving.
+
+        <br><br>
+
+        I have hands-on experience developing web applications
+        using Python, Django, Django REST Framework, React.js,
+        Flask and database technologies such as MongoDB,
+        MySQL and Oracle Database.
+
+        <br><br>
+
+        I completed a Software Developer Internship with the
+        Indian Army, where I worked on an Oracle APEX-based
+        centralized information and management portal using
+        Oracle Database, SQL, PL/SQL, HTML, CSS and JavaScript.
+
+        <br><br>
+
+        I have also developed projects involving full-stack
+        application development, REST-based backend systems,
+        database management and algorithm visualization.
+
+        <br><br>
+
+        Currently, I am strengthening my Data Structures and
+        Algorithms, problem-solving and core computer science
+        fundamentals while preparing for software engineering
+        opportunities.
+      </p>
+    </div>
+
+    <!-- CODING PROFILES -->
+    <div class="profiles-section">
+
+      <h3 class="profiles-title">Coding Profiles</h3>
+
+      <div class="profiles-icons">
+
+        <a href="https://leetcode.com/u/semuskan/"
+           target="_blank" rel="noopener noreferrer">
+          <img
+            src="images/leetcode-3521542-2944960.webp"
+            alt="LeetCode"
+            class="profile-icon"
+          />
+        </a>
+
+        <a href="https://www.geeksforgeeks.org/profile/chaudharym7g4x?tab=activity"
+           target="_blank" rel="noopener noreferrer">
+          <img
+            src="images/119169043101580097794440231905187057223611079n-1617083628661.avif"
+            alt="GeeksforGeeks"
+            class="profile-icon"
+          />
+        </a>
+
+        <a href="https://www.naukri.com/code360/profile/67b99eff-9f51-4038-b95c-22aa2b0950c0"
+           target="_blank" rel="noopener noreferrer">
+          <img
+            src="images/cnlogo-32874.png"
+            alt="Coding Ninjas"
+            class="profile-icon"
+          />
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+
+  <img
+    src="images/down-arrow.png"
+    alt="Arrow"
+    class="icon arrow"
+    onclick="location.href='#experience'"
+  />
+
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+
+  <p class="section__text__p1">My Professional Journey</p>
+  <h1 class="title">Experience</h1>
+
+  <div class="experience-details-container">
+    <div class="about-containers">
+
+      <div class="details-container experience-card">
+
+        <div class="experience-header">
+
+          <div>
+            <h2 class="experience-sub-title">
+              Software Developer Intern
+            </h2>
+
+            <h3>Indian Army – OSCC</h3>
+
+            <p class="experience-duration">
+              <i class="fas fa-calendar-alt"></i>
+              September 2026 – November 20, 2026
+            </p>
+
+            <p class="experience-duration">
+              <i class="fas fa-clock"></i>
+              75-Day Internship Program
+            </p>
+          </div>
+
+          <img
+            src="images/indian-army-logo-png-11746792435iucj9zjyty.webp"
+            alt="Indian Army"
+            class="edu-logo"
+          />
+
+        </div>
+
+        <div class="experience-description">
+
+          <p>
+            Worked on the development of a centralized
+            information and management portal for the
+            Ordinance Service Computer Centre (OSCC).
+          </p>
+
+          <ul>
+            <li>
+              Developed web-based modules using Oracle APEX,
+              HTML, CSS and JavaScript.
+            </li>
+
+            <li>
+              Worked with Oracle Database, SQL and PL/SQL
+              for database operations and data management.
+            </li>
+
+            <li>
+              Contributed to modules for GeM, NIC and DPP
+              publications, advisories, FAQs and information
+              management.
+            </li>
+
+            <li>
+              Developed a ticket management system supporting
+              ticket submission, assignment, tracking and
+              historical records.
+            </li>
+
+            <li>
+              Developed administrative functionalities for
+              managing publications, advisories, FAQs,
+              documents and tickets.
+            </li>
+
+            <li>
+              Explored document-based retrieval workflows
+              using Ollama and Retrieval-Augmented Generation
+              (RAG).
+            </li>
+          </ul>
+
+        </div>
+
+        <div class="experience-tech">
+          <strong>Technologies:</strong>
+          Oracle APEX, Oracle Database, SQL, PL/SQL,
+          HTML, CSS, JavaScript, ORDS, Ollama
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <img
+    src="images/down-arrow.png"
+    alt="Arrow"
+    class="icon arrow"
+    onclick="location.href='#skills'"
+  />
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+  <p class="section__text__p1">Explore My Technical</p>
+  <h1 class="title">Skills</h1>
+
+  <div class="experience-details-container">
+    <div class="about-containers">
+
+      <!-- PROGRAMMING -->
+      <div class="details-container">
+        <h2 class="experience-sub-title">Programming Languages</h2>
+
+        <div class="article-container">
+
+          <article>
+            <img src="images/python.png" class="icon" alt="Python" />
+            <div>
+              <h3>Python</h3>
+              <p>Working Knowledge</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/java-script.png" class="icon" alt="JavaScript" />
+            <div>
+              <h3>JavaScript</h3>
+              <p>Practical Experience</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/html.png" class="icon" alt="HTML" />
+            <div>
+              <h3>HTML5</h3>
+              <p>Working Knowledge</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/css-3.png" class="icon" alt="CSS" />
+            <div>
+              <h3>CSS3</h3>
+              <p>Working Knowledge</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/dbms.png" class="icon" alt="SQL" />
+            <div>
+              <h3>SQL / PL/SQL</h3>
+              <p>Practical Experience</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- FRAMEWORKS -->
+      <div class="details-container">
+        <h2 class="experience-sub-title">Frameworks & Technologies</h2>
+
+        <div class="article-container">
+
+          <article>
+            <img src="images/physics.png" class="icon" alt="React" />
+            <div>
+              <h3>React.js</h3>
+              <p>Working Knowledge</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/django.webp" class="icon" alt="Django" />
+            <div>
+              <h3>Django</h3>
+              <p>Working Knowledge</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/django.webp" class="icon" alt="DRF" />
+            <div>
+              <h3>Django REST Framework</h3>
+              <p>Working Knowledge</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/flask-python.png" class="icon" alt="Flask" />
+            <div>
+              <h3>Flask</h3>
+              <p>Working Knowledge</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/gtbit-logo.webp" class="icon" alt="Oracle APEX" />
+            <div>
+              <h3>Oracle APEX</h3>
+              <p>Practical Experience</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- DATABASES AND TOOLS -->
+      <div class="details-container">
+        <h2 class="experience-sub-title">Databases & Tools</h2>
+
+        <div class="article-container">
+
+          <article>
+            <img src="images/OIP.jpg" class="icon" alt="MongoDB" />
+            <div>
+              <h3>MongoDB</h3>
+              <p>Working Knowledge</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/dbms.png" class="icon" alt="MySQL" />
+            <div>
+              <h3>MySQL</h3>
+              <p>Working Knowledge</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/dbms.png" class="icon" alt="Oracle Database" />
+            <div>
+              <h3>Oracle Database</h3>
+              <p>Practical Experience</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/social.png" class="icon" alt="Git" />
+            <div>
+              <h3>Git & GitHub</h3>
+              <p>Working Knowledge</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/python.png" class="icon" alt="VS Code" />
+            <div>
+              <h3>VS Code</h3>
+              <p>Working Knowledge</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- CORE CS -->
+      <div class="details-container">
+        <h2 class="experience-sub-title">Computer Science Fundamentals</h2>
+
+        <div class="article-container">
+
+          <article>
+            <img src="images/data-structures.png" class="icon" alt="DSA" />
+            <div>
+              <h3>Data Structures & Algorithms</h3>
+              <p>Practicing</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/dbms.png" class="icon" alt="DBMS" />
+            <div>
+              <h3>DBMS</h3>
+              <p>Fundamentals</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/oop.jpg" class="icon" alt="OOP" />
+            <div>
+              <h3>OOP</h3>
+              <p>Fundamentals</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/os.png" class="icon" alt="OS" />
+            <div>
+              <h3>Operating Systems</h3>
+              <p>Fundamentals</p>
+            </div>
+          </article>
+
+          <article>
+            <img src="images/cn.png" class="icon" alt="CN" />
+            <div>
+              <h3>Computer Networks</h3>
+              <p>Fundamentals</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <img
+    src="images/down-arrow.png"
+    alt="Arrow"
+    class="icon arrow"
+    onclick="location.href='#projects'"
+  />
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+
+  <p class="section__text__p1">Some Things I've Built</p>
+  <h1 class="title">Projects</h1>
+
+  <div class="experience-details-container">
+    <div class="about-containers">
+
+      <!-- PLACETRACK -->
+      <div class="details-container color-container">
+
+        <div class="article-container">
+          <img
+            src="images/placetrack.png"
+            alt="PlaceTrack Project"
+            class="project-img"
+          />
+        </div>
+
+        <h2 class="experience-sub-title project-title">
+          PlaceTrack
+        </h2>
+
+        <p>
+          A placement and interview management platform
+          to organize job applications, interviews,
+          preparation resources and notes.
+        </p>
+
+        <p class="project-tech">
+          React.js | Django REST Framework | MongoDB
+        </p>
+
+        <div class="btn-container">
+
+          <button
+            class="btn btn-color-2 project-btn"
+            onclick="window.open('https://github.com/Muskan-chaudhary123/PlaceTrack', '_blank')">
+            GitHub
+          </button>
+
+          <button
+            class="btn btn-color-2 project-btn"
+            onclick="window.open('https://place-track-self.vercel.app/', '_blank')">
+            Live Demo
+          </button>
+
+        </div>
+      </div>
+
+      <!-- ALGORITHM VISUALIZER -->
+      <div class="details-container color-container">
+
+        <div class="article-container">
+          <img
+            src="images/Screenshot 2026-04-01 180759.png"
+            alt="Algorithm Visualizer"
+            class="project-img"
+          />
+        </div>
+
+        <h2 class="experience-sub-title project-title">
+          Algorithm Visualizer
+        </h2>
+
+        <p>
+          An interactive web application that visualizes
+          sorting, searching, tree traversal and graph
+          algorithms through step-by-step animations.
+        </p>
+
+        <p class="project-tech">
+          Python | Flask | JavaScript | HTML | CSS
+        </p>
+
+        <div class="btn-container">
+
+          <button
+            class="btn btn-color-2 project-btn"
+            onclick="window.open('https://github.com/Muskan-chaudhary123/Algorithm_Visualizer', '_blank')">
+            GitHub
+          </button>
+
+          <button
+            class="btn btn-color-2 project-btn"
+            onclick="window.open('https://algorithm-visualizer-62t1.onrender.com/', '_blank')">
+            Live Demo
+          </button>
+
+        </div>
+      </div>
+
+      <!-- SMARTPACK -->
+      <div class="details-container color-container">
+
+        <div class="article-container">
+          <img
+            src="images/Screenshot 2026-12-09 183755.png"
+            alt="SmartPack Project"
+            class="project-img"
+          />
+        </div>
+
+        <h2 class="experience-sub-title project-title">
+          SmartPack
+        </h2>
+
+        <p>
+          A team-developed software project focused on
+          solving a practical problem through a web-based
+          application.
+        </p>
+
+        <p class="project-tech">
+          Python | Flask | JavaScript | SQLite | REST APIs
+        </p>
+
+        <p class="certificate-desc">
+          Collaborative project – 4-member team
+        </p>
+
+        <div class="btn-container">
+
+          <button
+            class="btn btn-color-2 project-btn"
+            onclick="window.open('https://github.com/Muskan-chaudhary123/SmartPack.git', '_blank')">
+            GitHub
+          </button>
+
+          <button
+            class="btn btn-color-2 project-btn"
+            onclick="window.open('https://smartpack-wv4w.onrender.com/', '_blank')">
+            Live Demo
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <img
+    src="images/down-arrow.png"
+    alt="Arrow"
+    class="icon arrow"
+    onclick="location.href='#certificates'"
+  />
+
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+
+  <p class="section__text__p1">My Achievements</p>
+  <h1 class="title">Certificates & Achievements</h1>
+
+  <div class="experience-details-container">
+    <div class="about-containers">
+
+      <div class="details-container color-container">
+
+        <div class="article-container">
+          <img
+            src="images/spartkthonMuskan.png"
+            alt="Walmart Sparkathon Certificate"
+            class="project-img"
+          />
+        </div>
+
+        <h2 class="experience-sub-title project-title">
+          Walmart Sparkathon
+        </h2>
+
+        <p class="certificate-desc">Participation Certificate</p>
+
+        <div class="btn-container">
+          <a href="images/spartkthonMuskan.png" target="_blank"
+             rel="noopener noreferrer">
+            <button class="btn btn-color-2 project-btn">View</button>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="details-container color-container">
+
+        <div class="article-container">
+          <img
+            src="images/IAInternshipCertificate.jpeg"
+            alt="Indian Army Internship Certificate"
+            class="project-img"
+          />
+        </div>
+
+        <h2 class="experience-sub-title project-title">
+          Indian Army Internship 
+        </h2>
+
+        <p class="certificate-desc">Internship Certificate</p>
+
+        <div class="btn-container">
+          <a href="images/IAInternshipCertificate.jpeg" target="_blank"
+             rel="noopener noreferrer">
+            <button class="btn btn-color-2 project-btn">View</button>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="details-container color-container">
+
+        <div class="article-container">
+          <img
+            src="images/gfgMuskan.png"
+            alt="GeeksforGeeks Certificate"
+            class="project-img"
+          />
+        </div>
+
+        <h2 class="experience-sub-title project-title">
+          Full Stack Development
+        </h2>
+
+        <p class="certificate-desc">Course Completion</p>
+
+        <div class="btn-container">
+          <a href="images/gfgMuskan.png" target="_blank"
+             rel="noopener noreferrer">
+            <button class="btn btn-color-2 project-btn">View</button>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="details-container color-container">
+
+        <div class="article-container">
+          <img
+            src="images/sihMuskan.jpg"
+            alt="Smart India Hackathon Certificate"
+            class="project-img"
+          />
+        </div>
+
+        <h2 class="experience-sub-title project-title">
+          Smart India Hackathon
+        </h2>
+
+        <p class="certificate-desc">Participation Certificate</p>
+
+        <div class="btn-container">
+          <a href="images/sihMuskan.jpg" target="_blank"
+             rel="noopener noreferrer">
+            <button class="btn btn-color-2 project-btn">View</button>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+
+  <p class="section__text__p1">Let's Connect</p>
+  <h1 class="title">Contact Me</h1>
+
+  <div class="contact-info-upper-container">
+
+    <div class="contact-info-container">
+      <img
+        src="images/email.png"
+        alt="Email"
+        class="icon contact-icon email-icon"
+      />
+
+      <p>
+        <a href="mailto:chaudharymuskan713@gmail.com">
+          chaudharymuskan713@gmail.com
+        </a>
+      </p>
+    </div>
+
+    <div class="contact-info-container">
+      <img
+        src="images/Color-of-the-LinkedIn-Logo.jpg"
+        alt="LinkedIn"
+        class="icon contact-icon"
+      />
+
+      <p>
+        <a href="https://www.linkedin.com/in/muskan-chaudhary-3a737a318/"
+           target="_blank" rel="noopener noreferrer">
+          LinkedIn Profile
+        </a>
+      </p>
+    </div>
+
+    <div class="contact-info-container">
+      <img
+        src="images/Github-Logo-Transparent-Background-PNG.png"
+        alt="GitHub"
+        class="icon contact-icon"
+      />
+
+      <p>
+        <a href="https://github.com/Muskan-chaudhary123"
+           target="_blank" rel="noopener noreferrer">
+          GitHub Profile
+        </a>
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+  <nav>
+    <div class="nav-links-container">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <p>Copyright &#169; 2025 Muskan Chaudhary. All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
